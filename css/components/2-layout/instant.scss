@@ -1,0 +1,204 @@
+.instant {
+  width: 100%;
+  max-width: 318px;
+  &__head {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    background-color: $main;
+    margin-bottom: 10px;
+  }
+  &__btns {
+    background: $white;
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+  }
+  &__btn {
+    position: relative;
+    width: 50%;
+    text-align: center;
+    box-sizing: border-box;
+    input {
+      cursor: pointer;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      appearance: none;
+      opacity: 0;
+      &:checked + label {
+        background: $blue;
+        color: $white;
+      }
+    }
+    label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 13px;
+      line-height: 16px;
+      font-family: $mainFont;
+      color: $textColor;
+      font-weight: 500;
+      background: $white;
+      height: 40px;
+      box-sizing: border-box;
+      @include transition;
+      text-transform: uppercase;
+    }
+  }
+  &__select {
+    width: 100%;
+    position: relative;
+    &-icon {
+      pointer-events: none;
+      position: absolute;
+      top: 50%;
+      right: 15px;
+      width: 12px;
+      height: 6px;
+      @include transformY;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    select {
+      width: 100%;
+      background: $white;
+      appearance: none;
+      -webkit-appearance: none;
+      padding: 10px 20px;
+      box-sizing: border-box;
+      font-size: 14px;
+      line-height: 20px;
+      color: $textColor;
+      font-family: $mainFont;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+  }
+  &__body {
+    background: $main;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+  &__radios {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  &__radio {
+    position: relative;
+    width: calc(33.3% - 10px);
+    overflow: hidden;
+    input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      appearance: none;
+      opacity: 0;
+      cursor: pointer;
+      &:checked + label {
+        background: $orange;
+      }
+    }
+    label {
+      @include transition;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 14px;
+      line-height: 20px;
+      font-family: $mainFont;
+      color: $textColor;
+      font-weight: 800;
+      background: $white;
+      height: 40px;
+      box-sizing: border-box;
+    }
+  }
+  &__row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    &-select {
+      display: flex;
+      position: relative;
+      select {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        appearance: none;
+        -webkit-appearance: none;
+        box-sizing: border-box;
+        font-size: 15px;
+        line-height: 17px;
+        color: $textColor;
+        font-family: $mainFont;
+        font-weight: 500;
+        background-color: transparent;
+        padding: 10px 55px 10px 15px;
+      }
+      &-currency {
+        width: 40px;
+        height: 40px;
+        margin-right: 3px;
+        background-color: $white;
+      }
+      &-icon {
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        box-sizing: border-box;
+        background-color: $white;
+        img {
+          width: 12px;
+          height: 6px;
+        }
+      }
+    }
+    &-input {
+      width: calc(100% - 100px);
+      position: relative;
+      overflow: hidden;
+      input {
+        width: 100%;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        font-family: $mainFont;
+        font-size: 14px;
+        line-height: 19px;
+        font-weight: 500;
+        color: $textColor;
+        text-transform: uppercase;
+        height: 40px;
+        &::placeholder {
+          color: rgba($textColor, 0.3);
+        }
+      }
+    }
+  }
+  .button {
+    width: 100%;
+    margin-top: 14px;
+  }
+}

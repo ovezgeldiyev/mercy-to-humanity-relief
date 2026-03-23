@@ -1,0 +1,211 @@
+.contact {
+  background-color: $white;
+  .auto__container {
+    max-width: 1200px;
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    &-content {
+      padding: 45px 20px 90px 0;
+      width: 40%;
+      background-color: $blue;
+      color: $white;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      &::before {
+        position: absolute;
+        top: 0;
+        right: calc(100% - 1px);
+        width: 3000px;
+        height: 100%;
+        content: "";
+        background-color: $blue;
+      }
+
+      h1 {
+        margin-bottom: 100px;
+      }
+    }
+    &-foot {
+      margin: auto 0 0 0;
+      h6 {
+        margin-bottom: 18px;
+      }
+    }
+    &-social {
+      display: flex;
+      align-items: center;
+      position: relative;
+      a {
+        width: 27px;
+        height: 27px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 20px;
+        &:last-child {
+          margin: 0;
+        }
+        &.sm {
+          width: 16px;
+        }
+        img {
+          width: 100%;
+        }
+      }
+    }
+    &-links {
+      max-width: 340px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    &-form {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 650px;
+      margin: 0 0 0 auto;
+      padding: 50px 0 50px 20px;
+      box-sizing: border-box;
+
+      &-wrapper {
+        width: 60%;
+        background-color: $white;
+        position: relative;
+        z-index: 2;
+        overflow: hidden;
+      }
+    }
+    .input {
+      &__outer {
+        width: calc(50% - 5px);
+        max-width: 318px;
+        margin: 15px 0;
+        &.big {
+          width: 100%;
+          max-width: unset;
+        }
+      }
+    }
+    .button {
+      width: 100%;
+      max-width: 180px;
+      margin: 20px 0 0 0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      &:hover {
+        background-color: $textColor;
+        color: $white;
+        span {
+          &::before {
+            border-color: $white;
+          }
+        }
+      }
+    }
+  }
+  &__link {
+    display: flex;
+    align-items: center;
+    color: $white;
+    margin-bottom: 10px;
+    &.big {
+      align-items: flex-start;
+      span {
+        margin-top: 6px;
+      }
+    }
+    &-wrapper {
+      margin-bottom: 40px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    &:last-child {
+      margin: 0;
+    }
+    b {
+      width: calc(100% - 30px);
+      font-weight: 600;
+    }
+    span {
+      width: 16px;
+      height: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 14px;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 750px
+@mixin contact-sm-md {
+  .contact {
+    &__inner {
+      flex-direction: column;
+      &-content {
+        width: calc(100% + 40px);
+        margin: 0 -20px;
+        padding: 50px 20px 60px 20px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        &::before {
+          display: none;
+        }
+      }
+      &-shape {
+        transform: translate(67%, 25%);
+      }
+      &-form {
+        max-width: unset;
+        padding: 30px 0;
+        &-wrapper {
+          width: 100%;
+        }
+      }
+      &-links {
+        width: 100%;
+        max-width: 320px;
+        margin: 0;
+      }
+      &-foot {
+        display: none;
+      }
+      h1 {
+        margin-bottom: 30px;
+        text-align: center;
+      }
+    }
+  }
+}
+// 540px
+@mixin contact-xsm-sm {
+  .contact {
+    &__inner {
+      &-form {
+        flex-direction: column;
+      }
+      .input {
+        &__outer {
+          width: 100%;
+          margin: 0 0 30px 0;
+          max-width: unset;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+      .button {
+        margin: 0 auto;
+      }
+    }
+  }
+}

@@ -1,0 +1,253 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  .search {
+    margin: 0 20px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include support-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include calc-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .lang {
+    display: none;
+  }
+  .search {
+    display: none;
+    margin: 0 0 40px 0;
+    &__form {
+      width: 100%;
+      background-color: $white;
+      border-radius: 10px;
+      padding: 17px 22px;
+      min-width: unset;
+      input {
+        &::placeholder {
+          color: #bababa;
+        }
+      }
+    }
+  }
+  .basket {
+    &Btn {
+      &__icon {
+        width: 28px;
+        height: 22px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        img {
+          width: 100%;
+        }
+      }
+      &__number {
+        display: none;
+      }
+      b {
+        display: none;
+      }
+    }
+  }
+  .main {
+    padding-top: 60px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include work-lg-xlg;
+  @include reports-lg-xlg;
+  @include help-lg-xlg;
+
+  @include donate-lg-xlg;
+}
+// 930px
+@include md-lg {
+  .banner {
+    padding: 35px 0;
+  }
+  @include hero-md-lg;
+  @include help-md-lg;
+  @include support-md-lg;
+  @include about-md-lg;
+  @include footer-md-lg;
+  @include calc-md-lg;
+  @include faq-md-lg;
+  @include reports-md-lg;
+  @include place-md-lg;
+}
+// 750px
+@include sm-md {
+  h1 {
+    &.large {
+      font-size: 50px;
+      line-height: 60px;
+    }
+  }
+  h2 {
+    font-size: 30px;
+    line-height: 35px;
+    &.sm {
+      font-size: 25px;
+      line-height: 30px;
+    }
+  }
+  .auto__container {
+    padding: 0 20px;
+  }
+  @include hero-sm-md;
+  @include help-sm-md;
+  @include info-sm-md;
+  @include faq-sm-md;
+  @include calc-sm-md;
+  @include contact-sm-md;
+  @include place-sm-md;
+  @include footer-sm-md;
+
+  @include donate-sm-md;
+  @include checkout-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .auto__container {
+    &.sm {
+      padding: 0 26px;
+    }
+  }
+  @include hero-sm-md-extra;
+  @include work-sm-md-extra;
+  @include reports-sm-md-extra;
+  @include footer-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    &.large {
+      font-size: 41px;
+      line-height: 54px;
+    }
+  }
+  h2 {
+    font-size: 25px;
+    line-height: 30px;
+    &.sm {
+      font-size: 22px;
+      line-height: 25px;
+    }
+  }
+  .basket {
+    position: fixed;
+    top: 60px;
+    height: calc(100% - 60px);
+    left: 0;
+    right: unset;
+    width: 100%;
+    max-width: unset;
+    min-width: unset;
+    padding-top: 10px;
+    overflow-y: auto;
+    box-sizing: border-box;
+    &__inner {
+      position: relative;
+      width: 100%;
+      max-width: unset;
+      min-width: unset;
+      border-radius: 10px 10px 0 0;
+      overflow: unset;
+      &::before {
+        right: 84px;
+        position: absolute;
+        content: "";
+        bottom: calc(100% - 1px);
+        width: 15px;
+        height: 15px;
+        background-color: $blue;
+        transform: translateY(50%) rotate(45deg);
+      }
+      &-head {
+        padding: 30px 20px 20px;
+      }
+      &-content {
+        padding: 0 20px;
+      }
+    }
+    &__total {
+      padding: 24px 20px;
+    }
+  }
+  .main {
+    &__wrapper {
+      display: flex;
+      flex-direction: column;
+      .work {
+        order: 2;
+      }
+    }
+  }
+  .banner {
+    padding: 0 0 30px 0;
+    .auto__container {
+      padding: 0;
+    }
+    &__inner {
+      .video {
+        min-height: 230px;
+        box-sizing: border-box;
+      }
+    }
+  }
+  .terms {
+    padding: 30px 0 100px;
+    &__inner {
+      h2 {
+        text-align: center;
+      }
+    }
+  }
+  @include header-xsm-sm;
+  @include hero-xsm-sm;
+  @include involve-xsm-sm;
+  @include help-xsm-sm;
+  @include support-xsm-sm;
+  @include about-xsm-sm;
+  @include info-xsm-sm;
+  @include contact-xsm-sm;
+  @include blogs-xsm-sm;
+  @include donation-xsm-sm;
+
+  @include donate-xsm-sm;
+  @include checkout-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+}
+// 380px
+@include xxxsm-xxsm {
+  .auto__container {
+    &.sm {
+      padding: 0 20px;
+    }
+  }
+  // @include hero-xxxsm-xxsm;
+}

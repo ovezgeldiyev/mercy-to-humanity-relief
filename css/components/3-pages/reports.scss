@@ -1,0 +1,166 @@
+.reports {
+  padding: 30px 0;
+  &__inner {
+    &-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin: 0 -20px;
+    }
+    h2 {
+      color: $primary;
+    }
+    .select {
+      display: none;
+    }
+  }
+  &Item {
+    width: calc(50% - 40px);
+    max-width: 540px;
+    margin: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    color: #3c3c3c;
+    border-radius: 10px;
+    background-color: #e3e3e3;
+    box-sizing: border-box;
+    &__image {
+      position: relative;
+      padding-bottom: 135%;
+      height: 100%;
+      box-sizing: border-box;
+      border-radius: 10px;
+      overflow: hidden;
+      &-wrapper {
+        width: 160px;
+      }
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__content {
+      width: calc(100% - 180px);
+      max-width: 580px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      b {
+        font-weight: 500;
+        color: $blue;
+        margin-bottom: 12px;
+      }
+    }
+    h5 {
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    p {
+      margin-bottom: 30px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .button {
+      width: 100%;
+      max-width: 140px;
+      margin: auto 0 0 0;
+      border-radius: 10px;
+      background-color: $textColor;
+      border: unset;
+      padding: 12px 14px;
+      &:hover {
+        background-color: $blue;
+      }
+    }
+  }
+}
+// 1024px
+@mixin reports-lg-xlg {
+  .reports {
+    &__inner {
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+      margin: 15px 10px;
+      padding: 20px;
+    }
+  }
+}
+// 930px
+@mixin reports-md-lg {
+  .reports {
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+    }
+    &Item {
+      width: 100%;
+      max-width: unset;
+      padding: 30px;
+      margin: 0 0 30px 0;
+      &:last-child {
+        margin: 0;
+      }
+      &__image {
+        &-wrapper {
+          width: 180px;
+        }
+      }
+      &__content {
+        width: calc(100% - 200px);
+        max-width: unset;
+      }
+    }
+  }
+}
+// 650px
+@mixin reports-sm-md-extra {
+  .reports {
+    padding: 15px 0;
+    &Item {
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 24px;
+      &:nth-child(n + 4) {
+        display: none;
+      }
+      &:nth-child(3) {
+        margin: 0;
+      }
+      &__image {
+        &-wrapper {
+          width: 160px;
+          margin-bottom: 20px;
+        }
+      }
+      &__content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        b {
+          margin-bottom: 8px;
+        }
+      }
+      h5 {
+        margin-bottom: 10px;
+      }
+      p {
+        margin-bottom: 18px;
+      }
+    }
+  }
+}

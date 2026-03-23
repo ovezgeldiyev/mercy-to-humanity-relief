@@ -1,0 +1,660 @@
+html[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+  input[type="tel"] {
+    text-align: right;
+  }
+  input[type="date"] {
+    text-align: right;
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    order: -1;
+  }
+  .lang {
+    padding: 0 0 0 20px;
+    margin: 0 0 0 20px;
+    &::before {
+      right: unset;
+      left: 0;
+    }
+  }
+  .search {
+    margin: 0 34px 0 20px;
+  }
+  .basket {
+    &__inner {
+      &-close {
+        right: unset;
+        left: 0;
+      }
+      &-remove {
+        svg {
+          margin: 0 0 0 8px;
+        }
+      }
+    }
+  }
+  .button {
+    direction: rtl;
+    span {
+      margin: 0 16px 0 0;
+      &::before {
+        transform: translate(3px, -50%) rotate(-135deg);
+      }
+    }
+    svg {
+      margin: 0 20px 0 0;
+    }
+  }
+  .instant {
+    &__inner {
+      &-select {
+        &::before {
+          right: unset;
+          left: 15px;
+        }
+      }
+    }
+    &__select {
+      &-icon {
+        right: unset;
+        left: 15px;
+      }
+    }
+    &__row {
+      &-select {
+        select {
+          padding: 10px 15px 10px 55px;
+        }
+      }
+      p {
+        span {
+          margin: 0 0 0 8px;
+        }
+      }
+    }
+  }
+  .nav {
+    &__inner {
+      &-links {
+        margin: 0 0 0 20px;
+        & > li {
+          margin: 0 0 0 24px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+  .drop {
+    &Menu {
+      &__flags {
+        span {
+          margin: 0 0 0 15px;
+        }
+      }
+    }
+  }
+  .burger {
+    margin: 0 30px 0 0;
+  }
+  .basket {
+    &Btn {
+      &__number {
+        margin: 0 0 0 5px;
+      }
+    }
+  }
+  .search {
+    &__form {
+      input {
+        padding: 15px 60px 15px 15px;
+      }
+    }
+  }
+  .check {
+    label {
+      padding: 0 32px 0 0;
+      &::before {
+        left: unset;
+        right: 0;
+      }
+      &::after {
+        left: unset;
+        right: 8px;
+      }
+    }
+  }
+  .checkc {
+    label {
+      padding: 0 44px 0 0;
+      &::before {
+        left: unset;
+        right: 0;
+      }
+      &::after {
+        left: unset;
+        right: 7px;
+      }
+    }
+  }
+  .radioc {
+    label {
+      padding: 0 44px 0 0;
+      &::before {
+        left: unset;
+        right: 0;
+      }
+      &::after {
+        left: unset;
+        right: 6px;
+      }
+    }
+  }
+  .select {
+    &.uniq {
+      &::before {
+        right: unset;
+        left: 15px;
+      }
+      select {
+        padding: 7px 15px 7px 35px;
+      }
+    }
+  }
+  .slick-slider {
+    .slick {
+      &-arrow {
+        &::before {
+          content: "" !important;
+        }
+      }
+    }
+  }
+  .pagination {
+    button {
+      &.button {
+        &::before {
+          transform: translate(-40%, -50%) rotate(-135deg);
+        }
+      }
+    }
+  }
+  .hero {
+    .slick {
+      &-arrow {
+        &::before {
+          content: "";
+          transform: scaleX(-1);
+        }
+      }
+      &-next {
+        left: 80px;
+        right: unset;
+      }
+      &-prev {
+        left: 135px;
+        right: unset;
+        &::before {
+          content: "";
+          transform: scaleX(1);
+        }
+      }
+    }
+    &Item {
+      &__inner {
+        .quote {
+          margin: 0 36px 0 0;
+        }
+      }
+    }
+  }
+  .support {
+    &Item {
+      &.big {
+        left: unset;
+        right: 0;
+      }
+      h3 {
+        left: unset;
+        right: 10px;
+      }
+    }
+  }
+  .about {
+    &__inner {
+      .slick {
+        &-arrow {
+          &::before {
+            content: "";
+            transform: scaleX(-1) !important;
+          }
+        }
+        &-prev {
+          right: unset;
+          left: calc(50% + 10px);
+          &::before {
+            content: "";
+            transform: scaleX(1) !important;
+          }
+        }
+        &-next {
+          left: unset;
+          right: calc(50% + 10px);
+        }
+      }
+    }
+    &Gallery {
+      right: unset;
+      left: -80px;
+    }
+  }
+  .help {
+    &Item {
+      &__link {
+        left: unset;
+        right: 20px;
+        &:hover {
+          span {
+            transform: translateX(-6px);
+          }
+        }
+        span {
+          margin: 0 16px 0 0;
+          &::before {
+            transform: translateY(-50%) rotate(-135deg);
+          }
+        }
+      }
+      .button {
+        left: unset;
+        right: 12px;
+      }
+    }
+  }
+  .involve {
+    &__inner {
+      .slick {
+        &-prev {
+          right: calc(50% + 10px);
+          left: unset;
+        }
+        &-next {
+          left: calc(50% + 10px);
+          right: unset;
+        }
+      }
+    }
+    &Item {
+      &__content {
+        h6 {
+          padding: 0 0 0 30px;
+          span {
+            right: unset;
+            left: 0;
+            &::before {
+              transform: translateY(-50%) rotate(-135deg);
+            }
+          }
+        }
+      }
+    }
+  }
+  .faq {
+    &__inner {
+      padding: 0 0 0 calc(100% - 370px);
+      &::before {
+        right: unset;
+        left: 0;
+      }
+    }
+    &Item {
+      &__title {
+        span {
+          transform: scaleX(-1);
+        }
+      }
+      &__body {
+        right: unset;
+        left: 0;
+      }
+    }
+  }
+  .footer {
+    &__main {
+      &-socials {
+        a {
+          margin: 0 0 0 16px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+    &__info {
+      margin: 0 0 0 30px;
+    }
+  }
+  .blogs {
+    &__inner {
+      &-social {
+        a {
+          margin: 0 0 0 20px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+  .checkout {
+    &__bg {
+      img {
+        transform: scaleX(-1);
+      }
+    }
+    &__head {
+      .checkout {
+        &__back {
+          left: unset;
+          right: 0;
+          svg {
+            margin: 0 0 0 5px;
+            transform: scaleX(-1);
+          }
+        }
+      }
+    }
+    &Basket {
+      &__row {
+        &.last {
+          p {
+            margin: 0 0 0 48px;
+          }
+        }
+      }
+      &__buttons {
+        margin: 0 10px 0 0;
+      }
+      &__item {
+        button {
+          margin: 0 0 0 12px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+    &__sub {
+      .select {
+        &::before {
+          right: unset;
+          left: 15px;
+        }
+      }
+    }
+    &__total {
+      &-secure {
+        span {
+          margin: 0 0 0 8px;
+        }
+      }
+    }
+  }
+  .contact {
+    &__inner {
+      &-form {
+        margin: 0 auto 0 0;
+        padding-right: 20px;
+        padding-left: 0;
+      }
+      &-content {
+        padding-left: 20px;
+        padding-right: 0;
+        &::before {
+          right: unset;
+          left: calc(100% - 1px);
+        }
+      }
+      &-social {
+        a {
+          margin: 0 0 0 20px;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+    &__link {
+      span {
+        margin: 0 0 0 14px;
+      }
+    }
+  }
+  .donation {
+    &Top {
+      &__bg {
+        img {
+          transform: scaleX(-1);
+        }
+      }
+    }
+  }
+  .calc {
+    &Summary {
+      right: unset;
+      left: 0;
+      &__body {
+        &-select {
+          padding: 5px 18px 5px 25px;
+          &::before {
+            right: unset;
+            left: 14px;
+          }
+        }
+      }
+    }
+    &Form {
+      &__title {
+        .select {
+          &::before {
+            right: unset;
+            left: 15px;
+          }
+        }
+      }
+      .input {
+        &__outer {
+          p {
+            span {
+              margin: 0 20px 0 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  html[dir="rtl"] {
+    .search {
+      margin: 0 20px;
+    }
+    .nav {
+      &__inner {
+        &-links {
+          margin-left: 12px;
+          & > li {
+            margin-left: 14px;
+          }
+        }
+      }
+    }
+    .hero {
+      .slick {
+        &-next {
+          left: 30px;
+        }
+        &-prev {
+          left: 80px;
+        }
+      }
+    }
+    .support {
+      &Item {
+        h3 {
+          right: 6px;
+        }
+      }
+    }
+    .about {
+      &Gallery {
+        left: -30px;
+      }
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  html[dir="rtl"] {
+    .search {
+      margin: 0 0 40px 0;
+    }
+    .nav {
+      &__inner {
+        &-links {
+          margin: 0;
+          & > li {
+            margin: 0 0 40px 0;
+          }
+        }
+        &-link {
+          padding: 0 0 0 45px;
+          &::before {
+            right: unset;
+            left: 15px;
+          }
+        }
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  html[dir="rtl"] {
+    .about {
+      &Gallery {
+        left: unset;
+      }
+    }
+    .faq {
+      &__inner {
+        padding-left: calc(100% - 280px);
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  html[dir="rtl"] {
+    .footer {
+      &__info {
+        margin: 0;
+      }
+    }
+    .contact {
+      &__inner {
+        &-content {
+          padding: 20px 20px 40px 20px;
+        }
+        &-form {
+          padding: 30px 0 50px;
+        }
+      }
+    }
+    .donation {
+      padding: 0;
+    }
+    .hero {
+      .slick {
+        &-next {
+          left: 20px;
+        }
+        &-prev {
+          left: 70px;
+        }
+      }
+    }
+    .faq {
+      &__inner {
+        padding-left: 0;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  html[dir="rtl"] {
+    .basket {
+      &__inner {
+        &::before {
+          right: unset;
+          left: 84px;
+        }
+      }
+    }
+    .hero {
+      .slick {
+        &-dots {
+          justify-content: center;
+        }
+      }
+    }
+    .about {
+      &__inner {
+        .slick {
+          &-prev {
+            left: calc(50% + 5px);
+          }
+          &-next {
+            right: calc(50% + 5px);
+          }
+        }
+      }
+    }
+    .checkout {
+      &Basket {
+        &__buttons {
+          margin: 0;
+        }
+      }
+      &__total {
+        &-secure {
+          span {
+            margin: 0 0 0 8px;
+          }
+        }
+        &-row {
+          &.last {
+            p {
+              margin: 0 0 0 50px;
+            }
+          }
+        }
+      }
+    }
+    .donate {
+      &__inner {
+        .select {
+          &.uniq {
+            select {
+              padding: 15px 15px 15px 35px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

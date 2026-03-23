@@ -1,0 +1,424 @@
+html[dir=rtl] {
+  direction: rtl;
+  text-align: right;
+}
+html[dir=rtl] input[type=tel] {
+  text-align: right;
+}
+html[dir=rtl] input[type=date] {
+  text-align: right;
+}
+html[dir=rtl] input[type=date]::-webkit-calendar-picker-indicator {
+  -webkit-box-ordinal-group: 0;
+          order: -1;
+}
+html[dir=rtl] .lang {
+  padding: 0 0 0 20px;
+  margin: 0 0 0 20px;
+}
+html[dir=rtl] .lang::before {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .search {
+  margin: 0 34px 0 20px;
+}
+html[dir=rtl] .basket__inner-close {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .basket__inner-remove svg {
+  margin: 0 0 0 8px;
+}
+html[dir=rtl] .button {
+  direction: rtl;
+}
+html[dir=rtl] .button span {
+  margin: 0 16px 0 0;
+}
+html[dir=rtl] .button span::before {
+  -webkit-transform: translate(3px, -50%) rotate(-135deg);
+          transform: translate(3px, -50%) rotate(-135deg);
+}
+html[dir=rtl] .button svg {
+  margin: 0 20px 0 0;
+}
+html[dir=rtl] .instant__inner-select::before {
+  right: unset;
+  left: 15px;
+}
+html[dir=rtl] .instant__select-icon {
+  right: unset;
+  left: 15px;
+}
+html[dir=rtl] .instant__row-select select {
+  padding: 10px 15px 10px 55px;
+}
+html[dir=rtl] .instant__row p span {
+  margin: 0 0 0 8px;
+}
+html[dir=rtl] .nav__inner-links {
+  margin: 0 0 0 20px;
+}
+html[dir=rtl] .nav__inner-links > li {
+  margin: 0 0 0 24px;
+}
+html[dir=rtl] .nav__inner-links > li:last-child {
+  margin: 0;
+}
+html[dir=rtl] .dropMenu__flags span {
+  margin: 0 0 0 15px;
+}
+html[dir=rtl] .burger {
+  margin: 0 30px 0 0;
+}
+html[dir=rtl] .basketBtn__number {
+  margin: 0 0 0 5px;
+}
+html[dir=rtl] .search__form input {
+  padding: 15px 60px 15px 15px;
+}
+html[dir=rtl] .check label {
+  padding: 0 32px 0 0;
+}
+html[dir=rtl] .check label::before {
+  left: unset;
+  right: 0;
+}
+html[dir=rtl] .check label::after {
+  left: unset;
+  right: 8px;
+}
+html[dir=rtl] .checkc label {
+  padding: 0 44px 0 0;
+}
+html[dir=rtl] .checkc label::before {
+  left: unset;
+  right: 0;
+}
+html[dir=rtl] .checkc label::after {
+  left: unset;
+  right: 7px;
+}
+html[dir=rtl] .radioc label {
+  padding: 0 44px 0 0;
+}
+html[dir=rtl] .radioc label::before {
+  left: unset;
+  right: 0;
+}
+html[dir=rtl] .radioc label::after {
+  left: unset;
+  right: 6px;
+}
+html[dir=rtl] .select.uniq::before {
+  right: unset;
+  left: 15px;
+}
+html[dir=rtl] .select.uniq select {
+  padding: 7px 15px 7px 35px;
+}
+html[dir=rtl] .slick-slider .slick-arrow::before {
+  content: "" !important;
+}
+html[dir=rtl] .pagination button.button::before {
+  -webkit-transform: translate(-40%, -50%) rotate(-135deg);
+          transform: translate(-40%, -50%) rotate(-135deg);
+}
+html[dir=rtl] .hero .slick-arrow::before {
+  content: "";
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .hero .slick-next {
+  left: 80px;
+  right: unset;
+}
+html[dir=rtl] .hero .slick-prev {
+  left: 135px;
+  right: unset;
+}
+html[dir=rtl] .hero .slick-prev::before {
+  content: "";
+  -webkit-transform: scaleX(1);
+          transform: scaleX(1);
+}
+html[dir=rtl] .heroItem__inner .quote {
+  margin: 0 36px 0 0;
+}
+html[dir=rtl] .supportItem.big {
+  left: unset;
+  right: 0;
+}
+html[dir=rtl] .supportItem h3 {
+  left: unset;
+  right: 10px;
+}
+html[dir=rtl] .about__inner .slick-arrow::before {
+  content: "";
+  -webkit-transform: scaleX(-1) !important;
+          transform: scaleX(-1) !important;
+}
+html[dir=rtl] .about__inner .slick-prev {
+  right: unset;
+  left: calc(50% + 10px);
+}
+html[dir=rtl] .about__inner .slick-prev::before {
+  content: "";
+  -webkit-transform: scaleX(1) !important;
+          transform: scaleX(1) !important;
+}
+html[dir=rtl] .about__inner .slick-next {
+  left: unset;
+  right: calc(50% + 10px);
+}
+html[dir=rtl] .aboutGallery {
+  right: unset;
+  left: -80px;
+}
+html[dir=rtl] .helpItem__link {
+  left: unset;
+  right: 20px;
+}
+html[dir=rtl] .helpItem__link:hover span {
+  -webkit-transform: translateX(-6px);
+          transform: translateX(-6px);
+}
+html[dir=rtl] .helpItem__link span {
+  margin: 0 16px 0 0;
+}
+html[dir=rtl] .helpItem__link span::before {
+  -webkit-transform: translateY(-50%) rotate(-135deg);
+          transform: translateY(-50%) rotate(-135deg);
+}
+html[dir=rtl] .helpItem .button {
+  left: unset;
+  right: 12px;
+}
+html[dir=rtl] .involve__inner .slick-prev {
+  right: calc(50% + 10px);
+  left: unset;
+}
+html[dir=rtl] .involve__inner .slick-next {
+  left: calc(50% + 10px);
+  right: unset;
+}
+html[dir=rtl] .involveItem__content h6 {
+  padding: 0 0 0 30px;
+}
+html[dir=rtl] .involveItem__content h6 span {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .involveItem__content h6 span::before {
+  -webkit-transform: translateY(-50%) rotate(-135deg);
+          transform: translateY(-50%) rotate(-135deg);
+}
+html[dir=rtl] .faq__inner {
+  padding: 0 0 0 calc(100% - 370px);
+}
+html[dir=rtl] .faq__inner::before {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .faqItem__title span {
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .faqItem__body {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .footer__main-socials a {
+  margin: 0 0 0 16px;
+}
+html[dir=rtl] .footer__main-socials a:last-child {
+  margin: 0;
+}
+html[dir=rtl] .footer__info {
+  margin: 0 0 0 30px;
+}
+html[dir=rtl] .blogs__inner-social a {
+  margin: 0 0 0 20px;
+}
+html[dir=rtl] .blogs__inner-social a:last-child {
+  margin: 0;
+}
+html[dir=rtl] .checkout__bg img {
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .checkout__head .checkout__back {
+  left: unset;
+  right: 0;
+}
+html[dir=rtl] .checkout__head .checkout__back svg {
+  margin: 0 0 0 5px;
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .checkoutBasket__row.last p {
+  margin: 0 0 0 48px;
+}
+html[dir=rtl] .checkoutBasket__buttons {
+  margin: 0 10px 0 0;
+}
+html[dir=rtl] .checkoutBasket__item button {
+  margin: 0 0 0 12px;
+}
+html[dir=rtl] .checkoutBasket__item button:last-child {
+  margin: 0;
+}
+html[dir=rtl] .checkout__sub .select::before {
+  right: unset;
+  left: 15px;
+}
+html[dir=rtl] .checkout__total-secure span {
+  margin: 0 0 0 8px;
+}
+html[dir=rtl] .contact__inner-form {
+  margin: 0 auto 0 0;
+  padding-right: 20px;
+  padding-left: 0;
+}
+html[dir=rtl] .contact__inner-content {
+  padding-left: 20px;
+  padding-right: 0;
+}
+html[dir=rtl] .contact__inner-content::before {
+  right: unset;
+  left: calc(100% - 1px);
+}
+html[dir=rtl] .contact__inner-social a {
+  margin: 0 0 0 20px;
+}
+html[dir=rtl] .contact__inner-social a:last-child {
+  margin: 0;
+}
+html[dir=rtl] .contact__link span {
+  margin: 0 0 0 14px;
+}
+html[dir=rtl] .donationTop__bg img {
+  -webkit-transform: scaleX(-1);
+          transform: scaleX(-1);
+}
+html[dir=rtl] .calcSummary {
+  right: unset;
+  left: 0;
+}
+html[dir=rtl] .calcSummary__body-select {
+  padding: 5px 18px 5px 25px;
+}
+html[dir=rtl] .calcSummary__body-select::before {
+  right: unset;
+  left: 14px;
+}
+html[dir=rtl] .calcForm__title .select::before {
+  right: unset;
+  left: 15px;
+}
+html[dir=rtl] .calcForm .input__outer p span {
+  margin: 0 20px 0 0;
+}
+
+@media (max-width: 1180px) {
+  html[dir=rtl] .search {
+    margin: 0 20px;
+  }
+  html[dir=rtl] .nav__inner-links {
+    margin-left: 12px;
+  }
+  html[dir=rtl] .nav__inner-links > li {
+    margin-left: 14px;
+  }
+  html[dir=rtl] .hero .slick-next {
+    left: 30px;
+  }
+  html[dir=rtl] .hero .slick-prev {
+    left: 80px;
+  }
+  html[dir=rtl] .supportItem h3 {
+    right: 6px;
+  }
+  html[dir=rtl] .aboutGallery {
+    left: -30px;
+  }
+}
+@media (max-width: 1024px) {
+  html[dir=rtl] .search {
+    margin: 0 0 40px 0;
+  }
+  html[dir=rtl] .nav__inner-links {
+    margin: 0;
+  }
+  html[dir=rtl] .nav__inner-links > li {
+    margin: 0 0 40px 0;
+  }
+  html[dir=rtl] .nav__inner-link {
+    padding: 0 0 0 45px;
+  }
+  html[dir=rtl] .nav__inner-link::before {
+    right: unset;
+    left: 15px;
+  }
+}
+@media (max-width: 930px) {
+  html[dir=rtl] .aboutGallery {
+    left: unset;
+  }
+  html[dir=rtl] .faq__inner {
+    padding-left: calc(100% - 280px);
+  }
+}
+@media (max-width: 750px) {
+  html[dir=rtl] .footer__info {
+    margin: 0;
+  }
+  html[dir=rtl] .contact__inner-content {
+    padding: 20px 20px 40px 20px;
+  }
+  html[dir=rtl] .contact__inner-form {
+    padding: 30px 0 50px;
+  }
+  html[dir=rtl] .donation {
+    padding: 0;
+  }
+  html[dir=rtl] .hero .slick-next {
+    left: 20px;
+  }
+  html[dir=rtl] .hero .slick-prev {
+    left: 70px;
+  }
+  html[dir=rtl] .faq__inner {
+    padding-left: 0;
+  }
+}
+@media (max-width: 540px) {
+  html[dir=rtl] .basket__inner::before {
+    right: unset;
+    left: 84px;
+  }
+  html[dir=rtl] .hero .slick-dots {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  html[dir=rtl] .about__inner .slick-prev {
+    left: calc(50% + 5px);
+  }
+  html[dir=rtl] .about__inner .slick-next {
+    right: calc(50% + 5px);
+  }
+  html[dir=rtl] .checkoutBasket__buttons {
+    margin: 0;
+  }
+  html[dir=rtl] .checkout__total-secure span {
+    margin: 0 0 0 8px;
+  }
+  html[dir=rtl] .checkout__total-row.last p {
+    margin: 0 0 0 50px;
+  }
+  html[dir=rtl] .donate__inner .select.uniq select {
+    padding: 15px 15px 15px 35px;
+  }
+}

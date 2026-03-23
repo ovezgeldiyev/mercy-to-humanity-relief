@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Reports</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.png" alt="" />
+          </a>
+          <div class="header__inner-main">
+            <nav class="nav" id="menu">
+              <div class="nav__inner">
+                <div class="search">
+                  <form action="" class="search__form">
+                    <input
+                      type="search"
+                      placeholder="What can we help you with"
+                    />
+                    <button type="submit" class="search__icon">
+                      <svg>
+                        <use xlink:href="#search"></use>
+                      </svg>
+                    </button>
+                  </form>
+                </div>
+                <ul class="nav__inner-links">
+                  <li class="drop">
+                    <div class="nav__inner-link faqBtn" data-faq="#faq-1">
+                      Campaigns
+                    </div>
+                    <div class="dropMenu faqEvent" id="faq-1">
+                      <div class="dropMenu__inner">
+                        <ul class="dropMenu__list">
+                          <li>
+                            <a href="#"> Palestine Emergency </a>
+                          </li>
+                          <li>
+                            <a href="#"> General appeal page </a>
+                          </li>
+                          <li>
+                            <a href="#">Yemen Water Appeal </a>
+                          </li>
+                          <li>
+                            <a href="#"> Where Most Needed </a>
+                          </li>
+                          <li>
+                            <a href="#"> Pay Your Zakat </a>
+                          </li>
+                          <li>
+                            <a href="#"> Zakat Calculator </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="drop">
+                    <div class="nav__inner-link faqBtn" data-faq="#faq-2">
+                      Get Involved
+                    </div>
+                    <div class="dropMenu faqEvent" id="faq-2">
+                      <div class="dropMenu__inner">
+                        <ul class="dropMenu__list">
+                          <li>
+                            <a href="#"> News & Blogs </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="drop">
+                    <div class="nav__inner-link faqBtn" data-faq="#faq-3">
+                      About Us
+                    </div>
+                    <div class="dropMenu faqEvent" id="faq-3">
+                      <div class="dropMenu__inner">
+                        <ul class="dropMenu__list">
+                          <li>
+                            <a href="#"> Who We Are </a>
+                          </li>
+                          <li>
+                            <a href="#"> Our Reports </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <a href="#" class="nav__inner-link">Contact Us</a>
+                  </li>
+                </ul>
+                <a href="#" class="button secondary">
+                  Donate Now
+                  <span> </span>
+                </a>
+              </div>
+            </nav>
+            <div class="header__inner-buttons">
+              <div class="basketBtn" id="basketBtn">
+                <div class="basketBtn__number">0</div>
+                <div class="basketBtn__icon">
+                  <img src="./images/icons/basket.svg" alt="" />
+                </div>
+                <b> Basket </b>
+              </div>
+              <div class="search" id="searchContent">
+                <button type="button" class="searchBtn" id="searchBtn">
+                  <svg>
+                    <use xlink:href="#search"></use>
+                  </svg>
+                </button>
+                <div class="dropMenu">
+                  <div class="dropMenu__inner">
+                    <form action="" class="search__form">
+                      <input
+                        type="search"
+                        placeholder="What can we help you with"
+                      />
+                      <button type="submit" class="search__icon">
+                        <svg>
+                          <use xlink:href="#search"></use>
+                        </svg>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+              <div class="lang">
+                <div class="lang__inner">
+                  <div class="lang__icon">
+                    <img src="./images/icons/flags/faq/uk.png" alt="" />
+                  </div>
+                </div>
+                <div class="dropMenu">
+                  <div class="dropMenu__inner">
+                    <ul class="dropMenu__flags">
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img src="./images/icons/flags/faq/uk.png" alt="" />
+                          </span>
+                          <p>United Kingdom</p>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img
+                              src="./images/icons/flags/faq/malasia.png"
+                              alt=""
+                            />
+                          </span>
+                          <p>Malaysia</p>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img
+                              src="./images/icons/flags/faq/singapore.png"
+                              alt=""
+                            />
+                          </span>
+                          <p>Singapore</p>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img
+                              src="./images/icons/flags/faq/indonesia.png"
+                              alt=""
+                            />
+                          </span>
+                          <p>Indonesia</p>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img
+                              src="./images/icons/flags/faq/cambodia.png"
+                              alt=""
+                            />
+                          </span>
+                          <p>Cambodia</p>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="index.html">
+                          <span>
+                            <img
+                              src="./images/icons/flags/faq/sri-lanka.png"
+                              alt=""
+                            />
+                          </span>
+                          <p>Sri Lanka</p>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="button primary">
+                Donate Now
+                <span></span>
+              </a>
+              <div class="burger" id="menuBtn">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="basket" id="basket">
+      <div class="basket__inner">
+        <div class="basket__inner-head">
+          <h5>
+            Donation Basket
+            <div class="basket__inner-close" id="basketClose">
+              <span></span>
+            </div>
+          </h5>
+          <p>You have <b>1</b> item in your basket</p>
+        </div>
+        <div class="basket__inner-content">
+          <div class="basket__inner-row">
+            <h6>Gaza Emergency</h6>
+            <h5>£100</h5>
+          </div>
+          <p class="sm">
+            Location: Gaza <br />
+            Type: Where Most Needed
+          </p>
+          <div class="basket__inner-remove">
+            <svg>
+              <use xlink:href="#closeIcon"></use>
+            </svg>
+            Remove
+          </div>
+        </div>
+        <div class="basket__total">
+          <div class="basket__total-title">
+            <h5>Total:</h5>
+            <h5>$50</h5>
+          </div>
+          <button type="button" class="button primary">Checkout</button>
+          <button type="button" class="button secondary">
+            Make Another Donation
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- header end
+      =========================================== -->
+    <main class="main">
+      <!-- hero start
+    =========================================== -->
+      <section class="hero nonSlide">
+        <div class="hero__slider">
+          <div class="heroItem">
+            <div class="heroItem__bg">
+              <img src="./images/hero/6.jpg" alt="" />
+              <h1 class="mobRem">REPORTS</h1>
+            </div>
+            <div class="auto__container">
+              <div class="heroItem__inner center"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- hero end
+    =========================================== -->
+      <!-- reports start
+    =========================================== -->
+      <section class="reports">
+        <div class="auto__container">
+          <div class="reports__inner">
+            <div class="reports__inner-row">
+              <div class="reportsItem">
+                <div class="reportsItem__image-wrapper">
+                  <div class="reportsItem__image">
+                    <img src="./images/reports/1.jpg" alt="" />
+                  </div>
+                </div>
+                <div class="reportsItem__content">
+                  <b> 2023 </b>
+                  <h5>Annual Report</h5>
+                  <p>
+                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed
+                    diam nonumy eirmod tempor invidunt ut labore et dolore magna
+                    aliquyam erat, sed diam voluptua. At vero eos et accusam et
+                    justo duo dolores et ea rebum.
+                  </p>
+                  <a href="#" class="button primary">
+                    Read Now
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+              <div class="reportsItem">
+                <div class="reportsItem__image-wrapper">
+                  <div class="reportsItem__image">
+                    <img src="./images/reports/1.jpg" alt="" />
+                  </div>
+                </div>
+                <div class="reportsItem__content">
+                  <b> 2023 </b>
+                  <h5>Annual Report</h5>
+                  <p>
+                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed
+                    diam nonumy eirmod tempor invidunt ut labore et dolore magna
+                    aliquyam erat, sed diam voluptua. At vero eos et accusam et
+                    justo duo dolores et ea rebum.
+                  </p>
+                  <a href="#" class="button primary">
+                    Read Now
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+              <div class="reportsItem">
+                <div class="reportsItem__image-wrapper">
+                  <div class="reportsItem__image">
+                    <img src="./images/reports/1.jpg" alt="" />
+                  </div>
+                </div>
+                <div class="reportsItem__content">
+                  <b> 2023 </b>
+                  <h5>Annual Report</h5>
+                  <p>
+                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed
+                    diam nonumy eirmod tempor invidunt ut labore et dolore magna
+                    aliquyam erat, sed diam voluptua. At vero eos et accusam et
+                    justo duo dolores et ea rebum.
+                  </p>
+                  <a href="#" class="button primary">
+                    Read Now
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+              <div class="reportsItem">
+                <div class="reportsItem__image-wrapper">
+                  <div class="reportsItem__image">
+                    <img src="./images/reports/1.jpg" alt="" />
+                  </div>
+                </div>
+                <div class="reportsItem__content">
+                  <b> 2023 </b>
+                  <h5>Annual Report</h5>
+                  <p>
+                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed
+                    diam nonumy eirmod tempor invidunt ut labore et dolore magna
+                    aliquyam erat, sed diam voluptua. At vero eos et accusam et
+                    justo duo dolores et ea rebum.
+                  </p>
+                  <a href="#" class="button primary">
+                    Read Now
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- reports end
+    =========================================== -->
+      <!-- help start
+    =========================================== -->
+      <section class="help gray last">
+        <div class="auto__container">
+          <div class="help__inner">
+            <div class="help__inner-title">
+              <h2>RELATED APPEALS</h2>
+            </div>
+            <div class="help__inner-row">
+              <div class="helpItem">
+                <div class="helpItem__content">
+                  <h6 class="blue">APPEAL TITLE</h6>
+                  <h5>£XX will help X children for 1 year</h5>
+                  <p>
+                    If you’d like to support our Imam Fund, please choose from
+                    our most popular one-off.
+                  </p>
+                </div>
+                <div class="helpItem__image">
+                  <img src="./images/help/6.jpg" alt="" />
+                  <a href="#" class="button secondary">
+                    Add Donation
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+              <div class="helpItem">
+                <div class="helpItem__content">
+                  <h6 class="blue">APPEAL TITLE</h6>
+                  <h5>£XX will help X children for 1 year</h5>
+                  <p>
+                    If you’d like to support our Imam Fund, please choose from
+                    our most popular one-off.
+                  </p>
+                </div>
+                <div class="helpItem__image">
+                  <img src="./images/help/6.jpg" alt="" />
+                  <a href="#" class="button secondary">
+                    Add Donation
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+              <div class="helpItem">
+                <div class="helpItem__content">
+                  <h6 class="blue">APPEAL TITLE</h6>
+                  <h5>£XX will help X children for 1 year</h5>
+                  <p>
+                    If you’d like to support our Imam Fund, please choose from
+                    our most popular one-off.
+                  </p>
+                </div>
+                <div class="helpItem__image">
+                  <img src="./images/help/6.jpg" alt="" />
+                  <a href="#" class="button secondary">
+                    Add Donation
+                    <span> </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- help end
+=========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__info">
+              <div class="footer__info-logo">
+                <img src="./images/footer-logo.png" alt="" />
+              </div>
+              <h5>
+                <b> Contact Us </b>
+              </h5>
+              <p>
+                <b> Mercy to Humanity </b>
+                <br />
+                Unit 16, <br />
+                Skyline Business Village, <br />
+                London, <br />
+                E14 9TS
+              </p>
+              <div class="footer__info-logo big">
+                <img src="images/regulator.svg" alt="" />
+              </div>
+            </div>
+            <form action="#" class="footer__form">
+              <h3>Join our mailing list</h3>
+              <p>Get updates about our life-saving work around the world.</p>
+              <div class="input__row">
+                <div class="input">
+                  <input type="name" placeholder="First Name" />
+                </div>
+                <div class="input">
+                  <input type="name" placeholder="Last Name" />
+                </div>
+                <div class="input">
+                  <input type="email" placeholder="Email" />
+                </div>
+                <div class="input">
+                  <input type="tel" placeholder="Mobile Phone (Optional)" />
+                </div>
+              </div>
+              <div class="check">
+                <input type="checkbox" />
+                <label>
+                  I am happy to receive updates from email (inc. via social
+                  media) and SMS
+                </label>
+              </div>
+              <button type="submit" class="button">
+                Sign Up <span></span>
+              </button>
+              <p>
+                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed
+                diam nonumy eirmod tempor invidunt ut labore et dolore magna
+                aliquyam erat, sed diam voluptua.
+              </p>
+            </form>
+          </div>
+          <div class="footer__main">
+            <div class="footer__main-row">
+              <div class="footer__main-col">
+                <a href="#">Sponsor an orphan</a>
+                <a href="#">General Appeal Page</a>
+                <a href="#">Food Appeal</a>
+              </div>
+              <div class="footer__main-col">
+                <a href="#">Emergency Appeal</a>
+                <a href="#">Education Appeal</a>
+                <a href="#">Ramadan Appeal</a>
+              </div>
+              <div class="footer__main-col">
+                <a href="#">Blog</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Volunteer with us</a>
+              </div>
+              <div class="footer__main-col">
+                <a href="#">Cookie Policy</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+              </div>
+            </div>
+            <div class="footer__main-contact">
+              <h6>Stay Connected</h6>
+              <div class="footer__main-socials">
+                <a href="#">
+                  <img src="images/icons/social/facebook.svg" alt="" />
+                </a>
+                <a href="#">
+                  <img src="images/icons/social/twitter.svg" alt="" />
+                </a>
+                <a href="#">
+                  <img src="images/icons/social/linkedin.svg" alt="" />
+                </a>
+                <a href="#">
+                  <img src="images/icons/social/instagram.svg" alt="" />
+                </a>
+                <a href="#">
+                  <img src="images/icons/social/youtube.svg" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="footer__info mob">
+            <div class="footer__info-logo big">
+              <img src="images/regulator.svg" alt="" />
+            </div>
+            <div class="footer__info-logo">
+              <img src="./images/footer-logo.png" alt="" />
+            </div>
+            <h5>
+              <b> Contact Us </b>
+            </h5>
+            <p>
+              <b> Mercy to Humanity </b>
+              <br />
+              Unit 16 Skyline Business Village, <br />
+              London, E14 9TS <br />
+              Phone: +44 20 3422 3000
+            </p>
+          </div>
+          <div class="footer__copy">
+            <p>Registered charity 1195998.</p>
+            <p>
+              Disclaimer: Please reference your chosen PROJECT, otherwise funds
+              will go towards the Sadaqah Jariyah Fund.
+            </p>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+=========================================== -->
+      <div class="donate">
+        <div class="auto__container">
+          <div class="donate__inner">
+            <div class="donate__inner-title" id="donateBtn">
+              <h5>
+                <b> Quick </b>
+                Donate
+              </h5>
+              <span></span>
+            </div>
+            <div class="donate__inner-row" id="donateContent">
+              <div class="donate__inner-item">
+                <div class="select uniq">
+                  <select name="" id="">
+                    <option value="0" hidden>One-Off Donation</option>
+                    <option value="1">Lorem ipsum dolor</option>
+                    <option value="2">Lorem ipsum dolor</option>
+                    <option value="3">Lorem ipsum dolor sit</option>
+                  </select>
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <div class="select uniq">
+                  <select name="" id="">
+                    <option value="0" hidden>Select Fund</option>
+                    <option value="1">Lorem ipsum dolor</option>
+                    <option value="2">Lorem ipsum dolor</option>
+                    <option value="3">Lorem ipsum dolor sit</option>
+                  </select>
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <div class="input uniq">
+                  <input
+                    type="text"
+                    pattern="^\$\d{1,3}(,\d{3})*(\.\d+)?$"
+                    value=""
+                    data-type="currency"
+                    placeholder="£.00.00"
+                  />
+                </div>
+              </div>
+              <div class="donate__inner-item">
+                <button type="submit" class="button secondary">
+                  Donate Now
+                  <span> </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <!-- <svg>
+      <use xlink:href="#voice"></use>
+    </svg> -->
+    <svg style="display: none">
+      <symbol id="hand" viewBox="0 0 17.538 15.782">
+        <g>
+          <defs>
+            <clipPath id="clip-path">
+              <rect
+                id="Rectangle_58"
+                data-name="Rectangle 58"
+                width="17.538"
+                height="15.782"
+                fill="currentColor"
+              />
+            </clipPath>
+          </defs>
+          <g
+            id="Group_2214-2"
+            data-name="Group 2214"
+            clip-path="url(#clip-path)"
+          >
+            <path
+              id="Path_362"
+              data-name="Path 362"
+              d="M0,219.01a.563.563,0,0,1,.6-.357c.416.008.833,0,1.25,0a.8.8,0,0,0,.551-.189c.372-.312.753-.612,1.13-.916A3.651,3.651,0,0,1,5.9,216.7q2.363.005,4.726,0a1.115,1.115,0,0,1,.665.183.974.974,0,0,1,.389,1.085,1.01,1.01,0,0,1-.9.705c-.758.048-1.517.01-2.276.024-.091,0-.183,0-.274.009a.458.458,0,0,0-.407.453.463.463,0,0,0,.431.452c.291.012.582.007.873.007.907,0,1.815-.014,2.722,0a1.956,1.956,0,0,0,1.306-.465q1.212-.979,2.433-1.947a2.542,2.542,0,0,1,.6-.416.978.978,0,0,1,1.306.561c.014.037.028.075.042.112v.445a1.416,1.416,0,0,1-.513.687q-2.009,1.6-4.01,3.209a3.417,3.417,0,0,1-2.213.776q-4.991-.009-9.983,0A.8.8,0,0,1,0,222.127Z"
+              transform="translate(0 -206.807)"
+              fill="currentColor"
+            />
+            <path
+              id="Path_363"
+              data-name="Path 363"
+              d="M96.561,2.579a3.872,3.872,0,0,1-.647,1.971,11.3,11.3,0,0,1-2.455,2.675,18.021,18.021,0,0,1-1.537,1.145.234.234,0,0,1-.3.018A15.141,15.141,0,0,1,87.981,5.1,4.814,4.814,0,0,1,87,3.033,2.6,2.6,0,0,1,88.9.055,2.163,2.163,0,0,1,90.639.4a3.48,3.48,0,0,1,1.03,1.038c.071.115.11.095.176,0A3.333,3.333,0,0,1,93.2.217a2.234,2.234,0,0,1,2.727.657,2.676,2.676,0,0,1,.63,1.7"
+              transform="translate(-82.988 0)"
+              fill="currentColor"
+            />
+          </g>
+        </g>
+      </symbol>
+      <symbol id="search" viewBox="0 0 17.806 17.806">
+        <g
+          id="Icon_feather-search"
+          data-name="Icon feather-search"
+          transform="translate(0.75 0.75)"
+        >
+          <path
+            id="Path_14"
+            data-name="Path 14"
+            d="M18.718,11.609A7.109,7.109,0,1,1,11.609,4.5a7.109,7.109,0,0,1,7.109,7.109Z"
+            transform="translate(-4.5 -4.5)"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.5"
+          />
+          <path
+            id="Path_15"
+            data-name="Path 15"
+            d="M28.841,28.841l-3.866-3.866"
+            transform="translate(-12.845 -12.845)"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.5"
+          />
+        </g>
+      </symbol>
+      <symbol id="closeIcon" viewBox="0 0 9.304 9.304">
+        <g
+          id="Group_3232"
+          data-name="Group 3232"
+          transform="translate(-346.573 -22)"
+        >
+          <g
+            id="Group_3219"
+            data-name="Group 3219"
+            transform="translate(346.573 22)"
+          >
+            <path
+              id="Path_3759"
+              data-name="Path 3759"
+              d="M11.639,1.012H.506A.508.508,0,0,1,0,.506H0A.508.508,0,0,1,.506,0H11.639a.508.508,0,0,1,.506.506h0A.508.508,0,0,1,11.639,1.012Z"
+              transform="translate(0 8.588) rotate(-45)"
+              fill="currentColor"
+            />
+            <path
+              id="Path_4005"
+              data-name="Path 4005"
+              d="M11.639,1.012H.506A.508.508,0,0,1,0,.506H0A.508.508,0,0,1,.506,0H11.639a.508.508,0,0,1,.506.506h0A.508.508,0,0,1,11.639,1.012Z"
+              transform="translate(0.716 0) rotate(45)"
+              fill="currentColor"
+            />
+          </g>
+        </g>
+      </symbol>
+    </svg>
+
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/numberVal.js"></script>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background-color: $white;
+  &.big {
+    background-color: $white;
+    box-shadow: 0px 2px 4px 0px #00000016;
+    padding: 0;
+    .header {
+      &__inner {
+        background-color: transparent;
+        border-radius: unset;
+        height: 60px;
+        box-shadow: unset;
+        padding: 0;
+      }
+    }
+  }
+  .auto__container {
+    max-width: 1200px;
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+  }
+  &__inner {
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $white;
+    position: relative;
+    &-main {
+      display: flex;
+      justify-content: space-between;
+      width: calc(100% - 110px);
+      max-width: 890px;
+    }
+    &-buttons {
+      display: flex;
+      align-items: center;
+      & > .button {
+        min-width: 145px;
+        max-height: 40px;
+      }
+    }
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 88px;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &__inner {
+      &-main {
+        max-width: 830px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    padding: 0;
+    background-color: $white;
+    &.sticky {
+      box-shadow: 0px 5px 8px 0px #00000021;
+    }
+    &__inner {
+      background-color: transparent;
+      border-radius: unset;
+      height: 60px;
+      box-shadow: unset;
+      &-main {
+        width: unset;
+      }
+      &-buttons {
+        & > .button {
+          display: none;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      height: 60px;
+      box-sizing: border-box;
+      &-logo {
+        width: 63px;
+      }
+    }
+  }
+}
+// 390px
+@mixin header-xxxsm-xxsm {
+  .header {
+    &__inner {
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
